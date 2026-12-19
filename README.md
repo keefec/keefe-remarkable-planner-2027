@@ -6,6 +6,12 @@ A free, fully hyperlinked yearly planner, drawn at the reMarkable Paper Pure's e
 
 Open the link, then click `Planner_2027_PaperPure.pdf` under **Assets**.
 
+<img width="904" height="1204" alt="month-calendar" src="https://github.com/user-attachments/assets/43d5d583-8e09-4f9a-8683-3e3549b00b9f" />
+<img width="904" height="1204" alt="week-plan" src="https://github.com/user-attachments/assets/ed19da6b-a4cf-4d38-bbb7-d138966a28b8" />
+<img width="904" height="1204" alt="day-plan" src="https://github.com/user-attachments/assets/529eafe2-039b-4afe-9c52-3540fbc6c3ef" />
+<img width="904" height="1204" alt="year-at-a-glance" src="https://github.com/user-attachments/assets/cfc3c46a-d47b-43b8-8c0d-d98502a82dd6" />
+
+
 ## What's inside (2,451 pages)
 
 | Section | Pages |
